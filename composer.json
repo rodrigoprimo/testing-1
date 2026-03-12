@@ -1,7 +1,7 @@
 {
     "name": "larapkg/testing",
     "description": "Testing and code standards module",
-    "type": "library",
+    "type": "phpcodesniffer-standard",
     "autoload": {
         "psr-4": {
             "LaraPKG\\Testing\\": "src/"
